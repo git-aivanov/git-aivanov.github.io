@@ -1,15 +1,16 @@
 /* ===== Variant 3 — Экспертный контраст ===== */
-/* Палитра: тёмный графит + оранжевый + бирюзовый */
+/* Палитра: тёмный фон + #5A96B4 (бирюзово-синий) + #7896D2 (синий) */
 
 /* Header */
 .variant-3 .site-header {
-  background: #1a1a2e;
+  background: #3C3C3C;
   color: #fff;
   box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  border-bottom: 3px solid #5A96B4;
 }
 
 .variant-3 .site-header .logo {
-  color: #fa6900;
+  color: #D2F0F0;
 }
 
 .variant-3 .nav-menu a {
@@ -18,27 +19,28 @@
 
 /* Hero */
 .variant-3 .hero {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  background: linear-gradient(135deg, #3C3C3C 0%, #5A78B4 100%);
   color: #fff;
   padding: 100px 20px;
 }
 
 .variant-3 .hero h1 {
-  color: #fff;
+  color: #D2F0F0;
 }
 
 .variant-3 .hero p {
-  color: rgba(255,255,255,0.75);
+  color: rgba(255,255,255,0.8);
 }
 
 .variant-3 .btn {
-  background: #fa6900;
+  background: #5A96B4;
   color: #fff;
+  border: 2px solid #D2F0F0;
 }
 
 /* Services */
 .variant-3 .section:nth-child(even) {
-  background: #121220;
+  background: #2a2a2a;
 }
 
 .variant-3 .services-grid {
@@ -46,13 +48,13 @@
 }
 
 .variant-3 .service-card {
-  background: #1e1e36;
-  border: 1px solid #2a2a4a;
+  background: #3C3C3C;
+  border: 1px solid #5A5A5A;
   border-radius: 10px;
 }
 
 .variant-3 .service-card h3 {
-  color: #fa6900;
+  color: #D2F0F0;
 }
 
 .variant-3 .service-card p {
@@ -60,12 +62,12 @@
 }
 
 .variant-3 .service-card .icon svg {
-  fill: #128196;
+  fill: #78B4D2;
 }
 
 /* Advantages */
 .variant-3 .advantage-item .check {
-  background: #128196;
+  background: #5A96B4;
   color: #fff;
   flex-shrink: 0;
 }
@@ -85,16 +87,16 @@
 }
 
 .variant-3 .contact-info .label {
-  color: #128196;
+  color: #D2F0F0;
 }
 
 .variant-3 .form-stub {
-  background: #1e1e36;
-  border: 1px solid #2a2a4a;
+  background: #3C3C3C;
+  border: 1px solid #5A5A5A;
 }
 
 .variant-3 .form-stub h3 {
-  color: #fa6900;
+  color: #D2F0F0;
 }
 
 .variant-3 .form-stub p {
@@ -103,29 +105,29 @@
 
 .variant-3 .form-stub .form-placeholder input,
 .variant-3 .form-stub .form-placeholder textarea {
-  border-color: #2a2a4a;
-  background: #16162b;
+  border-color: #5A5A5A;
+  background: #2a2a2a;
   color: #fff;
 }
 
 .variant-3 .form-stub .form-placeholder input::placeholder,
 .variant-3 .form-stub .form-placeholder textarea::placeholder {
-  color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.4);
 }
 
 .variant-3 .form-stub .form-placeholder .btn {
-  background: #fa6900;
+  background: #5A96B4;
   color: #fff;
 }
 
 /* Footer */
 .variant-3 .site-footer {
-  background: #1a1a2e;
-  color: rgba(255,255,255,0.4);
-  border-top: 1px solid #2a2a4a;
+  background: #3C3C3C;
+  color: rgba(255,255,255,0.5);
+  border-top: 2px solid #5A96B4;
 }
 
 /* Section title */
 .variant-3 .section-title {
-  color: #fff;
+  color: #D2F0F0;
 }

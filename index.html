@@ -3,23 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ООО «Стандарт 24» — три варианта сайта-визитки</title>
-  <meta name="description" content="Три статических варианта дизайна сайта-визитки для ООО «Стандарт 24»: корпоративный, светлый минимализм и контрастный экспертный.">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>ООО «Стандарт 24» — Варианты дизайна</title>
   <style>
-    :root {
-      --ink: #132033;
-      --muted: #5c6b80;
-      --line: #dfe6ef;
-      --bg: #f3f6fa;
-      --white: #ffffff;
-      --blue: #18528c;
-      --orange: #f26a1b;
-    }
-
-    *,
-    *::before,
-    *::after {
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
       box-sizing: border-box;
     }
 
@@ -28,462 +16,280 @@
     }
 
     body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
       line-height: 1.6;
-      color: var(--ink);
-      background: var(--bg);
-      -webkit-font-smoothing: antialiased;
-    }
-
-    svg {
-      display: block;
-    }
-
-    a {
-      color: inherit;
+      color: #333;
+      background: #f8f9fa;
     }
 
     .container {
-      width: min(1160px, calc(100% - 48px));
-      margin-inline: auto;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
 
-    :focus-visible {
-      outline: 3px solid #2f80ed;
-      outline-offset: 3px;
-    }
-
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: 0;
-      padding: 10px 16px;
-      border-radius: 0 0 10px 0;
-      background: #fff;
-      color: var(--blue);
-      font-weight: 700;
-      z-index: 100;
-    }
-
-    .skip-link:focus {
-      left: 0;
-    }
-
+    /* Header */
     .page-header {
-      padding: 64px 0 44px;
-      background: radial-gradient(circle at 88% 0%, rgba(24, 82, 140, 0.12), transparent 40%),
-        radial-gradient(circle at 6% 100%, rgba(242, 106, 27, 0.1), transparent 36%), #fff;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: #eaf2fb;
-      color: var(--blue);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--orange);
+      background: #5A96B4;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
     }
 
     .page-header h1 {
-      max-width: 800px;
-      margin: 20px 0 16px;
-      font-size: clamp(2.1rem, 4.6vw, 3.3rem);
-      font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -0.03em;
+      font-size: 2rem;
+      margin-bottom: 8px;
     }
 
-    .page-header .lead {
-      max-width: 720px;
-      margin: 0 0 26px;
-      color: var(--muted);
-      font-size: 1.08rem;
+    .page-header p {
+      font-size: 1.05rem;
+      opacity: 0.8;
     }
 
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
+    /* Overview */
+    .overview {
+      padding: 48px 20px;
     }
 
-    .meta-row li {
-      padding: 6px 12px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.75);
-      color: #40546c;
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-
-    .variants {
+    .variant-cards {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 24px;
-      padding: 44px 0 8px;
     }
 
     .variant-card {
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 22px;
       background: #fff;
-      box-shadow: 0 10px 30px rgba(19, 32, 51, 0.06);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
     }
 
     .variant-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 22px 48px rgba(19, 32, 51, 0.12);
+      transform: translateY(-6px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
     }
 
-    .variant-card__preview {
-      display: block;
-      overflow: hidden;
-      aspect-ratio: 16 / 10;
-      background: #e8eef6;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .variant-card__preview img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      transition: transform 0.4s ease;
-    }
-
-    .variant-card:hover .variant-card__preview img {
-      transform: scale(1.03);
-    }
-
-    .variant-card__body {
+    .variant-card .preview {
+      height: 160px;
       display: flex;
-      flex: 1;
-      flex-direction: column;
-      padding: 24px 24px 26px;
-    }
-
-    .variant-card__top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .variant-card__num {
-      color: var(--muted);
-      font-size: 0.74rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .swatches {
-      display: flex;
-      gap: 5px;
-    }
-
-    .swatches span {
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      background: var(--c);
-      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
-    }
-
-    .variant-card h2 {
-      margin: 0 0 8px;
-      font-size: 1.35rem;
-      font-weight: 800;
-      line-height: 1.2;
-      letter-spacing: -0.015em;
-    }
-
-    .variant-card p {
-      margin: 0 0 18px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .features {
-      display: grid;
-      gap: 8px;
-      margin: 0 0 24px;
-      padding: 0;
-      list-style: none;
-      color: #3f5068;
-      font-size: 0.88rem;
-    }
-
-    .features li {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      line-height: 1.45;
-    }
-
-    .features li::before {
-      content: "";
-      flex-shrink: 0;
-      width: 6px;
-      height: 6px;
-      margin-top: 6px;
-      border-radius: 50%;
-      background: var(--blue);
-    }
-
-    .variant-card:nth-child(3) .features li::before {
-      background: var(--orange);
-    }
-
-    .btn {
-      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      margin-top: auto;
-      padding: 13px 22px;
-      border: 1px solid transparent;
-      border-radius: 999px;
-      background: var(--ink);
-      color: #fff;
-      font: inherit;
-      font-size: 0.95rem;
-      font-weight: 700;
-      line-height: 1.2;
+      padding: 24px;
       text-align: center;
-      text-decoration: none;
-      transition: background-color 0.2s ease, transform 0.2s ease;
     }
 
-    .btn:hover {
-      background: var(--blue);
-      transform: translateY(-1px);
+    .variant-card .preview h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
     }
 
-    .note {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      margin: 28px 0 64px;
-      padding: 20px 22px;
-      border: 1px solid #f0dcb0;
-      border-radius: 18px;
-      background: #fff9ea;
-      color: #66501c;
-      font-size: 0.92rem;
-    }
-
-    .note svg {
-      flex-shrink: 0;
-      width: 22px;
-      height: 22px;
-      margin-top: 2px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .note p {
-      margin: 0;
-    }
-
-    .note strong {
-      color: #43340f;
-    }
-
-    .page-footer {
-      padding: 28px 0 34px;
-      border-top: 1px solid var(--line);
-      background: #fff;
-      color: var(--muted);
+    .variant-card .preview p {
       font-size: 0.85rem;
+      opacity: 0.8;
     }
 
-    .page-footer__inner {
+    /* Preview backgrounds */
+    .variant-card-1 .preview {
+      background: linear-gradient(135deg, #5A96B4 0%, #7896D2 100%);
+      color: #fff;
+    }
+
+    .variant-card-2 .preview {
+      background: linear-gradient(135deg, #D2F0F0 0%, #E8F5F8 100%);
+      color: #5A96B4;
+    }
+
+    .variant-card-4 .preview {
+      background: linear-gradient(135deg, #3C3C3C 0%, #5A78B4 100%);
+      color: #D2F0F0;
+    }
+
+    .variant-card-5 .preview {
+      background: linear-gradient(135deg, #5A96B4 0%, #78B4D2 100%);
+      color: #fff;
+    }
+
+    .variant-card .card-body {
+      padding: 20px;
+    }
+
+    .variant-card .card-body h4 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    .variant-card .card-body p {
+      font-size: 0.88rem;
+      color: #666;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .variant-card .card-body .btn {
+      display: inline-block;
+      padding: 10px 24px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 6px;
+      color: #fff;
+      transition: opacity 0.2s;
+    }
+
+    .variant-card .card-body .btn:hover {
+      opacity: 0.85;
+    }
+
+    .btn-1, .btn-2, .btn-4, .btn-5 {
+      background: #5A96B4;
+    }
+
+    /* Palette dots */
+    .palette {
       display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px 24px;
+      gap: 6px;
+      margin-top: 12px;
+      justify-content: center;
     }
 
-    @media (max-width: 960px) {
-      .variants {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
+    .palette span {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.1);
     }
 
-    @media (max-width: 760px) {
-      .page-header {
-        padding: 48px 0 36px;
-      }
+    /* Footer */
+    .page-footer {
+      padding: 24px 20px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #999;
+    }
 
-      .variants {
+    /* Responsive */
+    @media (max-width: 700px) {
+      .variant-cards {
         grid-template-columns: 1fr;
-        padding-top: 32px;
       }
 
-      .variant-card__preview {
-        aspect-ratio: 16 / 9;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .container {
-        width: calc(100% - 32px);
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *,
-      *::before,
-      *::after {
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
+      .page-header h1 {
+        font-size: 1.5rem;
       }
     }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#variants">Перейти к вариантам</a>
 
   <header class="page-header">
     <div class="container">
-      <span class="eyebrow">ООО «Стандарт 24» · статический прототип</span>
-      <h1>Три варианта сайта-визитки</h1>
-      <p class="lead">
-        Одностраничные лендинги на основе текста из vision.md. В каждом варианте — услуги, преимущества,
-        контакты и форма обратной связи в виде заглушки. Выберите вариант, чтобы посмотреть его целиком.
-      </p>
-      <ul class="meta-row" aria-label="Технические особенности прототипа">
-        <li>Чистый HTML / CSS / JS</li>
-        <li>Адаптивная вёрстка</li>
-        <li>Форма обратной связи — заглушка</li>
-        <li>Контакты — заглушки</li>
-      </ul>
+      <h1>ООО «Стандарт 24»</h1>
+      <p>Варианты дизайна сайта-визитки</p>
     </div>
   </header>
 
-  <main class="container" id="variants">
-    <div class="variants">
-      <article class="variant-card">
-        <a class="variant-card__preview" href="variant-1/index.html" aria-label="Открыть вариант 1 — Корпоративный стандарт">
-          <img src="previews/variant-1.jpg" alt="Превью варианта 1 «Корпоративный стандарт»: синий первый экран, зелёная кнопка и карточка преимуществ" loading="lazy">
-        </a>
-        <div class="variant-card__body">
-          <div class="variant-card__top">
-            <span class="variant-card__num">Вариант 01</span>
-            <div class="swatches" aria-label="Палитра: синий, тёмно-синий, зелёный, светло-голубой">
-              <span style="--c:#18528c"></span>
-              <span style="--c:#0e2a47"></span>
-              <span style="--c:#3aa553"></span>
-              <span style="--c:#e8f0f9"></span>
+  <main class="overview">
+    <div class="container">
+      <div class="variant-cards">
+
+        <!-- Variant 1 -->
+        <div class="variant-card variant-card-1">
+          <div class="preview">
+            <div>
+              <h3>Вариант 1</h3>
+              <p>Корпоративный стандарт</p>
             </div>
           </div>
-          <h2>Корпоративный стандарт</h2>
-          <p>Строгий деловой стиль, который внушает доверие и сразу задаёт серьёзный тон.</p>
-          <ul class="features">
-            <li>Тёмная контактная полоса и белая шапка с навигацией</li>
-            <li>Синий первый экран с карточкой преимуществ</li>
-            <li>Сетка из шести услуг, этапы работы и блок контактов</li>
-          </ul>
-          <a class="btn" href="variant-1/index.html">Открыть вариант <span aria-hidden="true">→</span></a>
+          <div class="card-body">
+            <h4>Строгий корпоративный стиль</h4>
+            <p>Синий + светло-циан, классическая сетка. Ощущение надёжной компании.</p>
+            <div class="palette">
+              <span style="background:#5A96B4"></span>
+              <span style="background:#7896D2"></span>
+              <span style="background:#D2F0F0"></span>
+              <span style="background:#3C3C3C"></span>
+            </div>
+            <br>
+            <a href="variant-1/index.html" class="btn btn-1">Открыть вариант</a>
+          </div>
         </div>
-      </article>
 
-      <article class="variant-card">
-        <a class="variant-card__preview" href="variant-2/index.html" aria-label="Открыть вариант 2 — Светлый минимализм">
-          <img src="previews/variant-2.jpg" alt="Превью варианта 2 «Светлый минимализм»: белый первый экран, голубая сфера и плавающие карточки" loading="lazy">
-        </a>
-        <div class="variant-card__body">
-          <div class="variant-card__top">
-            <span class="variant-card__num">Вариант 02</span>
-            <div class="swatches" aria-label="Палитра: синий, голубой, красный, жёлтый">
-              <span style="--c:#0a4d8d"></span>
-              <span style="--c:#267ecc"></span>
-              <span style="--c:#f12e2a"></span>
-              <span style="--c:#ffba00"></span>
+        <!-- Variant 2 -->
+        <div class="variant-card variant-card-2">
+          <div class="preview">
+            <div>
+              <h3>Вариант 2</h3>
+              <p>Светлый эксперт</p>
             </div>
           </div>
-          <h2>Светлый минимализм</h2>
-          <p>Воздушный современный дизайн с мягкими подложками, скруглениями и понятной иерархией.</p>
-          <ul class="features">
-            <li>Белый первый экран с цветными акцентами</li>
-            <li>Плавающие карточки направлений и крупные мягкие карточки услуг</li>
-            <li>Синий CTA-блок и аккуратная форма заявки</li>
-          </ul>
-          <a class="btn" href="variant-2/index.html">Открыть вариант <span aria-hidden="true">→</span></a>
+          <div class="card-body">
+            <h4>Лёгкий минимализм</h4>
+            <p>Белый фон, голубые подложки, скруглённые карточки. Дружелюбный вид.</p>
+            <div class="palette">
+              <span style="background:#fff;border-color:#ccc"></span>
+              <span style="background:#D2F0F0"></span>
+              <span style="background:#5A96B4"></span>
+              <span style="background:#7896D2"></span>
+            </div>
+            <br>
+            <a href="variant-2/index.html" class="btn btn-2">Открыть вариант</a>
+          </div>
         </div>
-      </article>
 
-      <article class="variant-card">
-        <a class="variant-card__preview" href="variant-3/index.html" aria-label="Открыть вариант 3 — Экспертный контраст">
-          <img src="previews/variant-3.jpg" alt="Превью варианта 3 «Экспертный контраст»: тёмный первый экран с оранжевыми акцентами и плитками фактов" loading="lazy">
-        </a>
-        <div class="variant-card__body">
-          <div class="variant-card__top">
-            <span class="variant-card__num">Вариант 03</span>
-            <div class="swatches" aria-label="Палитра: тёмный графит, оранжевый, бирюзовый, светло-серый">
-              <span style="--c:#0e1a29"></span>
-              <span style="--c:#f26a1b"></span>
-              <span style="--c:#128196"></span>
-              <span style="--c:#f3f4f6"></span>
+        <!-- Variant 4 -->
+        <div class="variant-card variant-card-4">
+          <div class="preview">
+            <div>
+              <h3>Вариант 4</h3>
+              <p>Тёмный профессионал</p>
             </div>
           </div>
-          <h2>Экспертный контраст</h2>
-          <p>Запоминающийся стиль с тёмным фоном, оранжевым акцентом и крупной структурной типографикой.</p>
-          <ul class="features">
-            <li>Контрастный первый экран с плитками ключевых фактов</li>
-            <li>Табличная сетка услуг с эффектом наведения</li>
-            <li>Оранжевая CTA-полоса и тёмная контактная панель</li>
-          </ul>
-          <a class="btn" href="variant-3/index.html">Открыть вариант <span aria-hidden="true">→</span></a>
+          <div class="card-body">
+            <h4>Тёмный профессиональный стиль</h4>
+            <p>Тёмный графит + бирюзово-синий. Строгий и экспертный вид.</p>
+            <div class="palette">
+              <span style="background:#3C3C3C"></span>
+              <span style="background:#5A96B4"></span>
+              <span style="background:#D2F0F0"></span>
+              <span style="background:#5A78B4"></span>
+            </div>
+            <br>
+            <a href="variant-4/index.html" class="btn btn-4">Открыть вариант</a>
+          </div>
         </div>
-      </article>
-    </div>
 
-    <div class="note" role="note">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-      <p>
-        <strong>Что дальше:</strong> после выбора варианта подключаем форму обратной связи Яндекса в iframe,
-        заменяем контакты-заглушки на реальные данные и публикуем сайт на хостинге с привязкой домена.
-      </p>
+        <!-- Variant 5 -->
+        <div class="variant-card variant-card-5">
+          <div class="preview">
+            <div>
+              <h3>Вариант 5</h3>
+              <p>Яркий акцент</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <h4>Современный с акцентами</h4>
+            <p>Бирюзово-синий + голубой, яркие акценты. Энергичный и запоминающийся.</p>
+            <div class="palette">
+              <span style="background:#5A96B4"></span>
+              <span style="background:#78B4D2"></span>
+              <span style="background:#7896B4"></span>
+              <span style="background:#F0F0F0"></span>
+            </div>
+            <br>
+            <a href="variant-5/index.html" class="btn btn-5">Открыть вариант</a>
+          </div>
+        </div>
+
+      </div>
     </div>
   </main>
 
   <footer class="page-footer">
-    <div class="container page-footer__inner">
-      <span>© 2026 ООО «Стандарт 24». Демонстрационные материалы.</span>
-      <span>Статическая вёрстка без сборки · форма обратной связи будет подключена позднее</span>
+    <div class="container">
+      <p>&copy; 2026 ООО «Стандарт 24». Прототипы дизайна.</p>
     </div>
   </footer>
+
 </body>
 </html>

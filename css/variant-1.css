@@ -1,9 +1,9 @@
 /* ===== Variant 1 — Корпоративный стандарт ===== */
-/* Палитра: глубокий синий + зелёный CTA */
+/* Палитра: #5A96B4 (бирюзово-синий) + #D2F0F0 (светло-циан) */
 
 /* Header */
 .variant-1 .site-header {
-  background: #00336a;
+  background: #5A96B4;
   color: #fff;
 }
 
@@ -17,7 +17,7 @@
 
 /* Hero */
 .variant-1 .hero {
-  background: linear-gradient(135deg, #00336a 0%, #004a99 100%);
+  background: linear-gradient(135deg, #5A96B4 0%, #7896D2 100%);
   color: #fff;
   padding: 100px 20px;
 }
@@ -31,13 +31,14 @@
 }
 
 .variant-1 .btn {
-  background: #28a745;
+  background: #5A96B4;
   color: #fff;
+  border: 2px solid #fff;
 }
 
 /* Services */
 .variant-1 .section:nth-child(even) {
-  background: #f4f7fa;
+  background: #F0F0F0;
 }
 
 .variant-1 .services-grid {
@@ -46,21 +47,21 @@
 
 .variant-1 .service-card {
   background: #fff;
-  border: 1px solid #e0e6ed;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  border: 1px solid #D2D2D2;
+  box-shadow: 0 2px 8px rgba(90,150,180,0.08);
 }
 
 .variant-1 .service-card h3 {
-  color: #00336a;
+  color: #5A96B4;
 }
 
 .variant-1 .service-card .icon svg {
-  fill: #00336a;
+  fill: #5A96B4;
 }
 
 /* Advantages */
 .variant-1 .advantage-item .check {
-  background: #28a745;
+  background: #5A96B4;
   color: #fff;
   flex-shrink: 0;
 }
@@ -72,39 +73,39 @@
 
 /* Contact */
 .variant-1 .contact-section {
-  color: #333;
+  color: #3C3C3C;
 }
 
 .variant-1 .contact-info .label {
-  color: #00336a;
+  color: #5A96B4;
 }
 
 .variant-1 .form-stub {
-  background: #f4f7fa;
-  border: 1px solid #e0e6ed;
+  background: #F0F0F0;
+  border: 1px solid #D2D2D2;
 }
 
 .variant-1 .form-stub h3 {
-  color: #00336a;
+  color: #5A96B4;
 }
 
 .variant-1 .form-stub .form-placeholder input,
 .variant-1 .form-stub .form-placeholder textarea {
-  border-color: #c8d6e5;
+  border-color: #B4B4B4;
 }
 
 .variant-1 .form-stub .form-placeholder .btn {
-  background: #28a745;
+  background: #5A96B4;
   color: #fff;
 }
 
 /* Footer */
 .variant-1 .site-footer {
-  background: #00336a;
+  background: #3C3C3C;
   color: rgba(255,255,255,0.6);
 }
 
 /* Section title */
 .variant-1 .section-title {
-  color: #00336a;
+  color: #5A96B4;
 }

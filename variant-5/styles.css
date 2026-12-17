@@ -1,15 +1,14 @@
 :root {
-  --navy: #1a2940;
-  --blue-700: #0a4d8d;
-  --blue-600: #0e59a0;
-  --blue-500: #267ecc;
-  --blue-100: #e9f3fc;
-  --blue-50: #f5f9fd;
-  --red: #f12e2a;
-  --yellow: #ffba00;
-  --ink: #1a2940;
-  --muted: #5f7089;
-  --line: #e1eaf4;
+  --brand: #5A96B4;
+  --brand-dark: #7896D2;
+  --brand-mid: #7896B4;
+  --brand-light: #D2F0F0;
+  --brand-accent: #78B4D2;
+  --brand-deep: #5A78B4;
+  --ink: #3C3C3C;
+  --muted: #5a6b82;
+  --line: #D2D2D2;
+  --bg: #F0F0F0;
   --white: #ffffff;
 }
 
@@ -48,7 +47,7 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid var(--blue-500);
+  outline: 3px solid var(--brand);
   outline-offset: 2px;
 }
 
@@ -60,7 +59,7 @@ a {
   padding: 10px 16px;
   border-radius: 0 0 12px 0;
   background: var(--white);
-  color: var(--blue-700);
+  color: var(--brand);
   font-weight: 700;
 }
 
@@ -101,8 +100,8 @@ a {
   width: 42px;
   height: 42px;
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
-  box-shadow: 0 8px 18px rgba(38, 126, 204, 0.25);
+  background: linear-gradient(135deg, var(--brand), var(--brand-deep));
+  box-shadow: 0 8px 18px rgba(90, 150, 180, 0.25);
   color: #fff;
   font-size: 1rem;
   font-weight: 800;
@@ -115,7 +114,7 @@ a {
 }
 
 .logo__name {
-  color: var(--navy);
+  color: var(--brand);
   font-size: 1.1rem;
   font-weight: 800;
   letter-spacing: -0.01em;
@@ -139,7 +138,7 @@ a {
 .primary-nav > a:not(.btn) {
   padding: 9px 14px;
   border-radius: 999px;
-  color: #3e5069;
+  color: var(--ink);
   font-size: 0.95rem;
   font-weight: 600;
   text-decoration: none;
@@ -147,8 +146,8 @@ a {
 }
 
 .primary-nav > a:not(.btn):hover {
-  background: var(--blue-50);
-  color: var(--blue-700);
+  background: var(--brand-light);
+  color: var(--brand);
 }
 
 .primary-nav .nav-phone,
@@ -164,7 +163,7 @@ a {
 }
 
 .header-phone {
-  color: var(--navy);
+  color: var(--brand);
   font-size: 0.95rem;
   font-weight: 700;
   text-decoration: none;
@@ -172,7 +171,7 @@ a {
 }
 
 .header-phone:hover {
-  color: var(--blue-600);
+  color: var(--brand-dark);
 }
 
 .nav-toggle {
@@ -195,7 +194,7 @@ a {
   width: 100%;
   height: 2px;
   border-radius: 2px;
-  background: var(--navy);
+  background: var(--brand);
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
@@ -232,36 +231,36 @@ a {
 }
 
 .btn--primary {
-  background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+  background: linear-gradient(135deg, var(--brand), var(--brand-deep));
   color: #fff;
-  box-shadow: 0 10px 24px rgba(38, 126, 204, 0.28);
+  box-shadow: 0 10px 24px rgba(90, 150, 180, 0.28);
 }
 
 .btn--primary:hover {
-  box-shadow: 0 14px 30px rgba(38, 126, 204, 0.36);
+  box-shadow: 0 14px 30px rgba(90, 150, 180, 0.36);
   transform: translateY(-1px);
 }
 
 .btn--soft {
   border-color: var(--line);
-  background: #fff;
-  color: var(--navy);
-  box-shadow: 0 6px 18px rgba(26, 41, 64, 0.05);
+  background: var(--white);
+  color: var(--brand);
+  box-shadow: 0 6px 18px rgba(60, 60, 60, 0.05);
 }
 
 .btn--soft:hover {
-  border-color: #c9def3;
-  background: var(--blue-50);
+  border-color: #b8d0e4;
+  background: var(--brand-light);
 }
 
 .btn--white {
-  background: #fff;
-  color: var(--blue-700);
-  box-shadow: 0 12px 28px rgba(7, 48, 90, 0.22);
+  background: var(--white);
+  color: var(--brand);
+  box-shadow: 0 12px 28px rgba(60, 60, 60, 0.22);
 }
 
 .btn--white:hover {
-  background: #f2f8ff;
+  background: var(--brand-light);
   transform: translateY(-1px);
 }
 
@@ -293,8 +292,8 @@ a {
   gap: 9px;
   padding: 7px 14px;
   border-radius: 999px;
-  background: var(--blue-100);
-  color: var(--blue-700);
+  background: var(--brand-light);
+  color: var(--brand);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -305,7 +304,7 @@ a {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--red);
+  background: var(--brand-dark);
 }
 
 .section {
@@ -318,7 +317,7 @@ a {
 
 .section-head h2 {
   margin: 18px 0 0;
-  color: var(--navy);
+  color: var(--brand);
   font-size: clamp(1.9rem, 3.4vw, 2.6rem);
   font-weight: 800;
   line-height: 1.15;
@@ -349,8 +348,8 @@ a {
   position: relative;
   overflow: hidden;
   padding: 76px 0 96px;
-  background: radial-gradient(circle at 85% 20%, rgba(38, 126, 204, 0.15), transparent 42%),
-    radial-gradient(circle at 8% 96%, rgba(255, 186, 0, 0.14), transparent 36%), #fff;
+  background: radial-gradient(circle at 85% 20%, rgba(90, 150, 180, 0.15), transparent 42%),
+    radial-gradient(circle at 8% 96%, rgba(120, 180, 210, 0.14), transparent 36%), var(--white);
 }
 
 .hero__inner {
@@ -362,7 +361,7 @@ a {
 
 .hero h1 {
   margin: 22px 0 22px;
-  color: var(--navy);
+  color: var(--brand);
   font-size: clamp(2.4rem, 5.2vw, 3.9rem);
   font-weight: 800;
   line-height: 1.07;
@@ -371,7 +370,7 @@ a {
 
 .hero h1 .highlight {
   padding: 0 0.05em;
-  background: linear-gradient(transparent 66%, #ffe08a 66%);
+  background: linear-gradient(transparent 66%, var(--brand-light) 66%);
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -407,8 +406,8 @@ a {
   padding: 9px 14px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: var(--blue-50);
-  color: #33465f;
+  background: var(--brand-light);
+  color: var(--ink);
   font-size: 0.86rem;
   font-weight: 600;
   line-height: 1.35;
@@ -419,7 +418,7 @@ a {
   width: 16px;
   height: 16px;
   fill: none;
-  stroke: var(--blue-500);
+  stroke: var(--brand);
   stroke-width: 2.6;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -450,8 +449,8 @@ a {
   width: 330px;
   height: 330px;
   border-radius: 50%;
-  background: linear-gradient(145deg, #3a93df, #0a4d8d);
-  box-shadow: 0 30px 70px rgba(10, 77, 141, 0.28);
+  background: linear-gradient(145deg, var(--brand), var(--brand-deep));
+  box-shadow: 0 30px 70px rgba(90, 150, 180, 0.28);
   color: #fff;
   transform: translateY(-50%);
 }
@@ -491,8 +490,8 @@ a {
   bottom: 26px;
   width: 56px;
   height: 56px;
-  background: var(--yellow);
-  box-shadow: 0 12px 26px rgba(255, 186, 0, 0.35);
+  background: var(--brand-accent);
+  box-shadow: 0 12px 26px rgba(120, 180, 210, 0.35);
 }
 
 .hero-visual__accent--red {
@@ -500,7 +499,7 @@ a {
   right: 92px;
   width: 16px;
   height: 16px;
-  background: var(--red);
+  background: var(--brand-dark);
 }
 
 .float-card {
@@ -524,8 +523,8 @@ a {
   width: 40px;
   height: 40px;
   border-radius: 12px;
-  background: var(--blue-100);
-  color: var(--blue-600);
+  background: var(--brand-light);
+  color: var(--brand);
 }
 
 .float-card__icon svg {
@@ -551,7 +550,7 @@ a {
 
 .float-card strong {
   display: block;
-  color: var(--navy);
+  color: var(--brand);
   font-size: 0.9rem;
   line-height: 1.25;
 }
@@ -585,7 +584,7 @@ a {
 
 /* Services */
 .services {
-  background: var(--blue-50);
+  background: var(--bg);
 }
 
 .services-grid {
@@ -596,16 +595,16 @@ a {
 
 .service-card {
   padding: 28px;
-  border: 1px solid rgba(38, 126, 204, 0.08);
+  border: 1px solid rgba(90, 150, 180, 0.08);
   border-radius: 20px;
-  background: #fff;
-  box-shadow: 0 8px 24px rgba(26, 41, 64, 0.04);
+  background: var(--white);
+  box-shadow: 0 8px 24px rgba(60, 60, 60, 0.04);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .service-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 20px 44px rgba(26, 41, 64, 0.1);
+  box-shadow: 0 20px 44px rgba(60, 60, 60, 0.1);
 }
 
 .service-card__top {
@@ -621,8 +620,8 @@ a {
   width: 54px;
   height: 54px;
   border-radius: 16px;
-  background: var(--blue-100);
-  color: var(--blue-600);
+  background: var(--brand-light);
+  color: var(--brand);
 }
 
 .service-card__icon svg {
@@ -636,7 +635,7 @@ a {
 }
 
 .service-card__num {
-  color: #a9c1da;
+  color: #c0d8e8;
   font-size: 0.82rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -644,7 +643,7 @@ a {
 
 .service-card h3 {
   margin: 0 0 10px;
-  color: var(--navy);
+  color: var(--brand);
   font-size: 1.14rem;
   line-height: 1.32;
 }
@@ -669,7 +668,7 @@ a {
 
 .advantages__intro h2 {
   margin: 20px 0 18px;
-  color: var(--navy);
+  color: var(--brand);
   font-size: clamp(1.9rem, 3.4vw, 2.55rem);
   font-weight: 800;
   line-height: 1.15;
@@ -687,8 +686,8 @@ a {
   margin-top: 28px;
   padding: 24px 28px 24px 30px;
   border-radius: 18px;
-  background: var(--blue-50);
-  color: var(--navy);
+  background: var(--brand-light);
+  color: var(--brand-deep);
   font-size: 1.05rem;
   font-weight: 700;
   line-height: 1.5;
@@ -701,7 +700,7 @@ a {
   bottom: 0;
   left: 0;
   width: 5px;
-  background: var(--yellow);
+  background: var(--brand-accent);
 }
 
 .quote-card::after {
@@ -724,12 +723,12 @@ a {
 .advantage-card {
   padding: 26px;
   border-radius: 20px;
-  background: var(--blue-50);
+  background: var(--brand-light);
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .advantage-card:hover {
-  background: #edf5fd;
+  background: #c8e8f4;
   transform: translateY(-3px);
 }
 
@@ -740,9 +739,9 @@ a {
   height: 46px;
   margin-bottom: 18px;
   border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 6px 16px rgba(38, 126, 204, 0.14);
-  color: var(--blue-600);
+  background: var(--white);
+  box-shadow: 0 6px 16px rgba(90, 150, 180, 0.14);
+  color: var(--brand);
 }
 
 .advantage-card__icon svg {
@@ -757,7 +756,7 @@ a {
 
 .advantage-card h3 {
   margin: 0 0 8px;
-  color: var(--navy);
+  color: var(--brand);
   font-size: 1.05rem;
   line-height: 1.32;
 }
@@ -784,8 +783,8 @@ a {
   gap: 24px 32px;
   padding: 48px 56px;
   border-radius: 28px;
-  background: linear-gradient(125deg, #267ecc, #0a4d8d);
-  box-shadow: 0 24px 54px rgba(10, 77, 141, 0.22);
+  background: linear-gradient(125deg, var(--brand), var(--brand-deep));
+  box-shadow: 0 24px 54px rgba(90, 150, 180, 0.22);
   color: #fff;
 }
 
@@ -810,7 +809,7 @@ a {
   left: 38%;
   width: 170px;
   height: 170px;
-  background: rgba(255, 186, 0, 0.16);
+  background: rgba(120, 180, 210, 0.16);
 }
 
 .cta-panel > * {
@@ -833,7 +832,7 @@ a {
 
 /* Contacts */
 .contacts {
-  background: var(--blue-50);
+  background: var(--bg);
 }
 
 .contacts__grid {
@@ -845,7 +844,7 @@ a {
 
 .contacts__info h2 {
   margin: 18px 0 14px;
-  color: var(--navy);
+  color: var(--brand);
   font-size: clamp(1.9rem, 3.4vw, 2.55rem);
   font-weight: 800;
   line-height: 1.15;
@@ -882,8 +881,8 @@ a {
   width: 46px;
   height: 46px;
   border-radius: 14px;
-  background: var(--blue-100);
-  color: var(--blue-600);
+  background: var(--brand-light);
+  color: var(--brand);
 }
 
 .contact-card__icon svg,
@@ -910,14 +909,14 @@ a {
 }
 
 .contact-card a {
-  color: var(--navy);
+  color: var(--brand);
   font-size: 1.05rem;
   font-weight: 700;
   text-decoration: none;
 }
 
 .contact-card a:hover {
-  color: var(--blue-600);
+  color: var(--brand-dark);
   text-decoration: underline;
 }
 
@@ -961,7 +960,7 @@ a {
 
 .form-card__head h3 {
   margin: 0;
-  color: var(--navy);
+  color: var(--brand);
   font-size: 1.4rem;
   font-weight: 800;
   line-height: 1.25;
@@ -1004,13 +1003,13 @@ a {
 }
 
 .field label {
-  color: #3a4d66;
+  color: var(--ink);
   font-size: 0.84rem;
   font-weight: 700;
 }
 
 .req {
-  color: var(--red);
+  color: #c0392b;
 }
 
 .field input,
@@ -1018,10 +1017,10 @@ a {
 .field textarea {
   width: 100%;
   padding: 12px 14px;
-  border: 1px solid #dbe7f4;
+  border: 1px solid var(--line);
   border-radius: 12px;
-  background: #f8fbff;
-  color: var(--navy);
+  background: var(--brand-light);
+  color: var(--ink);
   font: inherit;
   font-size: 0.95rem;
   transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
@@ -1029,16 +1028,16 @@ a {
 
 .field input::placeholder,
 .field textarea::placeholder {
-  color: #96a8be;
+  color: #8aa8c0;
 }
 
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
   outline: none;
-  border-color: var(--blue-500);
-  background: #fff;
-  box-shadow: 0 0 0 4px rgba(38, 126, 204, 0.14);
+  border-color: var(--brand);
+  background: var(--white);
+  box-shadow: 0 0 0 4px rgba(90, 150, 180, 0.14);
 }
 
 .field textarea {
@@ -1050,7 +1049,7 @@ a {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  color: #44566f;
+  color: var(--ink);
   font-size: 0.88rem;
   line-height: 1.45;
   cursor: pointer;
@@ -1061,28 +1060,28 @@ a {
   width: 18px;
   height: 18px;
   margin: 2px 0 0;
-  accent-color: var(--blue-500);
+  accent-color: var(--brand);
 }
 
 .form-stub-note {
   margin: 18px 0 0;
   padding: 14px 16px;
   border-radius: 14px;
-  background: #eef7ff;
-  color: #365678;
+  background: var(--brand-light);
+  color: #3a5a6a;
   font-size: 0.86rem;
   line-height: 1.5;
 }
 
 .form-stub-note strong {
-  color: var(--blue-700);
+  color: var(--brand);
 }
 
 /* Footer */
 .site-footer {
   padding: 48px 0 24px;
   border-top: 1px solid var(--line);
-  background: #fff;
+  background: var(--white);
   color: var(--muted);
   font-size: 0.92rem;
 }
@@ -1106,7 +1105,7 @@ a {
 
 .footer__title {
   margin: 0 0 12px;
-  color: var(--navy);
+  color: var(--brand);
   font-size: 0.76rem;
   font-weight: 800;
   letter-spacing: 0.1em;
@@ -1123,18 +1122,18 @@ a {
 
 .footer__nav a,
 .footer__contacts a {
-  color: #4a5d76;
+  color: var(--muted);
   text-decoration: none;
 }
 
 .footer__nav a:hover,
 .footer__contacts a:hover {
-  color: var(--blue-600);
+  color: var(--brand);
   text-decoration: underline;
 }
 
 .footer__muted {
-  color: #8494aa;
+  color: #8aa8c0;
   font-size: 0.82rem;
 }
 
@@ -1144,8 +1143,8 @@ a {
   flex-wrap: wrap;
   gap: 8px 16px;
   padding-top: 20px;
-  border-top: 1px solid #edf3fa;
-  color: #7b8ca3;
+  border-top: 1px solid var(--line);
+  color: #8aa8c0;
   font-size: 0.82rem;
 }
 
@@ -1188,8 +1187,8 @@ a {
     gap: 4px;
     padding: 12px 24px 22px;
     border-bottom: 1px solid var(--line);
-    background: #fff;
-    box-shadow: 0 20px 40px rgba(26, 41, 64, 0.12);
+    background: var(--white);
+    box-shadow: 0 20px 40px rgba(60, 60, 60, 0.12);
   }
 
   .primary-nav.is-open {
@@ -1208,7 +1207,7 @@ a {
     padding: 12px 14px 0;
     border-top: 1px solid var(--line);
     border-radius: 0;
-    color: var(--navy);
+    color: var(--brand);
     font-weight: 700;
   }
 

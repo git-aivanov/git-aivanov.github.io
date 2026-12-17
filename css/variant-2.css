@@ -1,44 +1,45 @@
 /* ===== Variant 2 — Светлый эксперт ===== */
-/* Палитра: белый, голубые подложки, синий, красные и жёлтые акценты */
+/* Палитра: #5A96B4 (бирюзово-синий) + #D2F0F0 (светло-циан) + белый */
 
 /* Header */
 .variant-2 .site-header {
   background: #fff;
-  color: #1a2940;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  color: #3C3C3C;
+  box-shadow: 0 2px 12px rgba(90,150,180,0.08);
+  border-bottom: 3px solid #5A96B4;
 }
 
 .variant-2 .site-header .logo {
-  color: #0a4d8d;
+  color: #5A96B4;
 }
 
 .variant-2 .nav-menu a {
-  color: #1a2940;
+  color: #3C3C3C;
 }
 
 /* Hero */
 .variant-2 .hero {
-  background: linear-gradient(135deg, #f0f7ff 0%, #e8f4fd 100%);
-  color: #1a2940;
+  background: linear-gradient(135deg, #D2F0F0 0%, #E8F5F8 100%);
+  color: #3C3C3C;
   padding: 100px 20px;
 }
 
 .variant-2 .hero h1 {
-  color: #0a4d8d;
+  color: #5A96B4;
 }
 
 .variant-2 .hero p {
-  color: #1a2940;
+  color: #3C3C3C;
 }
 
 .variant-2 .btn {
-  background: #f12e2a;
+  background: #5A96B4;
   color: #fff;
 }
 
 /* Services */
 .variant-2 .section:nth-child(even) {
-  background: #f5f9fd;
+  background: #F0F0F0;
 }
 
 .variant-2 .services-grid {
@@ -48,68 +49,68 @@
 .variant-2 .service-card {
   background: #fff;
   border-radius: 16px;
-  box-shadow: 0 4px 16px rgba(10,77,141,0.06);
-  border: 1px solid #e8f0f8;
+  box-shadow: 0 4px 16px rgba(90,150,180,0.08);
+  border: 1px solid #D2D2D2;
 }
 
 .variant-2 .service-card h3 {
-  color: #0a4d8d;
+  color: #5A96B4;
 }
 
 .variant-2 .service-card .icon svg {
-  fill: #267ecc;
+  fill: #5A96B4;
 }
 
 /* Advantages */
 .variant-2 .advantage-item .check {
-  background: #ffba00;
+  background: #5A96B4;
   color: #fff;
   flex-shrink: 0;
 }
 
 /* About */
 .variant-2 .about-text {
-  color: #1a2940;
+  color: #3C3C3C;
 }
 
 /* Contact */
 .variant-2 .contact-section {
-  color: #1a2940;
+  color: #3C3C3C;
 }
 
 .variant-2 .contact-info .label {
-  color: #267ecc;
+  color: #5A96B4;
 }
 
 .variant-2 .form-stub {
-  background: #f5f9fd;
-  border: 1px solid #dce8f5;
+  background: #F0F0F0;
+  border: 1px solid #D2D2D2;
   border-radius: 16px;
 }
 
 .variant-2 .form-stub h3 {
-  color: #0a4d8d;
+  color: #5A96B4;
 }
 
 .variant-2 .form-stub .form-placeholder input,
 .variant-2 .form-stub .form-placeholder textarea {
-  border-color: #c8ddf0;
+  border-color: #B4B4B4;
   border-radius: 10px;
 }
 
 .variant-2 .form-stub .form-placeholder .btn {
-  background: #f12e2a;
+  background: #5A96B4;
   color: #fff;
   border-radius: 10px;
 }
 
 /* Footer */
 .variant-2 .site-footer {
-  background: #0a4d8d;
+  background: #3C3C3C;
   color: rgba(255,255,255,0.6);
 }
 
 /* Section title */
 .variant-2 .section-title {
-  color: #0a4d8d;
+  color: #5A96B4;
 }
