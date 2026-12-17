@@ -7,6 +7,7 @@
   <meta name="description" content="ООО «Стандарт 24» — многопрофильная экспертная компания: сертификация систем менеджмента ISO и ГОСТ Р, сертификация и декларирование по ТР ТС / ТР ЕАЭС, лабораторные испытания, экспертиза проектной документации, охрана труда и профессиональное обучение.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/variant-4/styles.css">
+  <script src="https://forms.yandex.ru/_static/embed.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -298,56 +299,13 @@
         <div class="form-card" id="form">
           <div class="form-card__head">
             <h3>Заявка на консультацию</h3>
-            <span class="badge-stub">Форма-заглушка</span>
           </div>
-          <p class="form-card__lead">Заполните поля — после подключения формы Яндекса заявка будет отправляться на почту компании.</p>
+          <p class="form-card__lead">Заполните форму — мы свяжемся с вами в ближайшее время.</p>
 
-          <form class="form" aria-describedby="form-stub-note" novalidate>
-            <div class="form__row">
-              <div class="field">
-                <label for="v1-name">Имя <span class="req" aria-hidden="true">*</span></label>
-                <input id="v1-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
-              </div>
-              <div class="field">
-                <label for="v1-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
-                <input id="v1-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
-              </div>
-            </div>
-            <div class="form__row">
-              <div class="field">
-                <label for="v1-email">E-mail</label>
-                <input id="v1-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru">
-              </div>
-              <div class="field">
-                <label for="v1-service">Интересующая услуга</label>
-                <select id="v1-service" name="service">
-                  <option value="">Выберите направление</option>
-                  <option value="iso">Сертификация систем менеджмента ISO и ГОСТ Р</option>
-                  <option value="tr">Сертификация и декларирование по ТР ТС / ТР ЕАЭС</option>
-                  <option value="tests">Лабораторные испытания продукции</option>
-                  <option value="expertise">Негосударственная экспертиза проектной документации</option>
-                  <option value="sout">Охрана труда, включая СОУТ</option>
-                  <option value="training">Профессиональное обучение</option>
-                  <option value="other">Другое / пока не определился</option>
-                </select>
-              </div>
-            </div>
-            <div class="field">
-              <label for="v1-message">Комментарий</label>
-              <textarea id="v1-message" name="message" rows="3" placeholder="Коротко опишите задачу"></textarea>
-            </div>
-            <label class="checkbox">
-              <input type="checkbox" name="consent" required>
-              <span>Согласен на обработку персональных данных</span>
-            </label>
-
-            <button class="btn btn--green btn--block" type="submit" disabled aria-disabled="true">Отправить заявку</button>
-          </form>
-
-          <p class="form-stub-note" id="form-stub-note">
-            <strong>Форма пока не подключена.</strong> Это статичная заглушка. На следующем этапе здесь появится
-            форма Яндекса в iframe, которая будет отправлять заявки на указанную почту.
-          </p>
+          <div class="ya-form-wrapper">
+            <script src="https://forms.yandex.ru/_static/embed.js"></script>
+            <iframe src="https://forms.yandex.ru/u/6b23b0f790290212a56c4a57?iframe=1" frameborder="0" name="ya-form-6b23b0f790290212a56c4a57" width="650" style="width:100%;max-width:650px"></iframe>
+          </div>
         </div>
       </div>
     </section>
