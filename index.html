@@ -1,23 +1,489 @@
 <!DOCTYPE html>
 <html lang="ru">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width,initial-scale=1">
-		<title>SANY</title>
-		<link rel="stylesheet" href="style.css">
-		<script src="script.js"></script>
-	</head>
-	<body>
-		<!-- page content -->
-		<style>
-			#i1{
-				height:80vh;
-				margin-left:auto;
-				margin-right:auto;
-				display:block;
-			}
-		</style>
-		<img id="i1" src="/img/sample1.jpg">
-	</body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ООО «Стандарт 24» — три варианта сайта-визитки</title>
+  <meta name="description" content="Три статических варианта дизайна сайта-визитки для ООО «Стандарт 24»: корпоративный, светлый минимализм и контрастный экспертный.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+    :root {
+      --ink: #132033;
+      --muted: #5c6b80;
+      --line: #dfe6ef;
+      --bg: #f3f6fa;
+      --white: #ffffff;
+      --blue: #18528c;
+      --orange: #f26a1b;
+    }
 
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    svg {
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    :focus-visible {
+      outline: 3px solid #2f80ed;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      padding: 10px 16px;
+      border-radius: 0 0 10px 0;
+      background: #fff;
+      color: var(--blue);
+      font-weight: 700;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .page-header {
+      padding: 64px 0 44px;
+      background: radial-gradient(circle at 88% 0%, rgba(24, 82, 140, 0.12), transparent 40%),
+        radial-gradient(circle at 6% 100%, rgba(242, 106, 27, 0.1), transparent 36%), #fff;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #eaf2fb;
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .page-header h1 {
+      max-width: 800px;
+      margin: 20px 0 16px;
+      font-size: clamp(2.1rem, 4.6vw, 3.3rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+
+    .page-header .lead {
+      max-width: 720px;
+      margin: 0 0 26px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .meta-row li {
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.75);
+      color: #40546c;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .variants {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      padding: 44px 0 8px;
+    }
+
+    .variant-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(19, 32, 51, 0.06);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .variant-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 48px rgba(19, 32, 51, 0.12);
+    }
+
+    .variant-card__preview {
+      display: block;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background: #e8eef6;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .variant-card__preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.4s ease;
+    }
+
+    .variant-card:hover .variant-card__preview img {
+      transform: scale(1.03);
+    }
+
+    .variant-card__body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 24px 24px 26px;
+    }
+
+    .variant-card__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .variant-card__num {
+      color: var(--muted);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .swatches {
+      display: flex;
+      gap: 5px;
+    }
+
+    .swatches span {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--c);
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+    }
+
+    .variant-card h2 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+    }
+
+    .variant-card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .features {
+      display: grid;
+      gap: 8px;
+      margin: 0 0 24px;
+      padding: 0;
+      list-style: none;
+      color: #3f5068;
+      font-size: 0.88rem;
+    }
+
+    .features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.45;
+    }
+
+    .features li::before {
+      content: "";
+      flex-shrink: 0;
+      width: 6px;
+      height: 6px;
+      margin-top: 6px;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+
+    .variant-card:nth-child(3) .features li::before {
+      background: var(--orange);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: auto;
+      padding: 13px 22px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #fff;
+      font: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--blue);
+      transform: translateY(-1px);
+    }
+
+    .note {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin: 28px 0 64px;
+      padding: 20px 22px;
+      border: 1px solid #f0dcb0;
+      border-radius: 18px;
+      background: #fff9ea;
+      color: #66501c;
+      font-size: 0.92rem;
+    }
+
+    .note svg {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .note p {
+      margin: 0;
+    }
+
+    .note strong {
+      color: #43340f;
+    }
+
+    .page-footer {
+      padding: 28px 0 34px;
+      border-top: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .page-footer__inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+    }
+
+    @media (max-width: 960px) {
+      .variants {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      .page-header {
+        padding: 48px 0 36px;
+      }
+
+      .variants {
+        grid-template-columns: 1fr;
+        padding-top: 32px;
+      }
+
+      .variant-card__preview {
+        aspect-ratio: 16 / 9;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        width: calc(100% - 32px);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#variants">Перейти к вариантам</a>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">ООО «Стандарт 24» · статический прототип</span>
+      <h1>Три варианта сайта-визитки</h1>
+      <p class="lead">
+        Одностраничные лендинги на основе текста из vision.md. В каждом варианте — услуги, преимущества,
+        контакты и форма обратной связи в виде заглушки. Выберите вариант, чтобы посмотреть его целиком.
+      </p>
+      <ul class="meta-row" aria-label="Технические особенности прототипа">
+        <li>Чистый HTML / CSS / JS</li>
+        <li>Адаптивная вёрстка</li>
+        <li>Форма обратной связи — заглушка</li>
+        <li>Контакты — заглушки</li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container" id="variants">
+    <div class="variants">
+      <article class="variant-card">
+        <a class="variant-card__preview" href="variant-1/index.html" aria-label="Открыть вариант 1 — Корпоративный стандарт">
+          <img src="previews/variant-1.jpg" alt="Превью варианта 1 «Корпоративный стандарт»: синий первый экран, зелёная кнопка и карточка преимуществ" loading="lazy">
+        </a>
+        <div class="variant-card__body">
+          <div class="variant-card__top">
+            <span class="variant-card__num">Вариант 01</span>
+            <div class="swatches" aria-label="Палитра: синий, тёмно-синий, зелёный, светло-голубой">
+              <span style="--c:#18528c"></span>
+              <span style="--c:#0e2a47"></span>
+              <span style="--c:#3aa553"></span>
+              <span style="--c:#e8f0f9"></span>
+            </div>
+          </div>
+          <h2>Корпоративный стандарт</h2>
+          <p>Строгий деловой стиль, который внушает доверие и сразу задаёт серьёзный тон.</p>
+          <ul class="features">
+            <li>Тёмная контактная полоса и белая шапка с навигацией</li>
+            <li>Синий первый экран с карточкой преимуществ</li>
+            <li>Сетка из шести услуг, этапы работы и блок контактов</li>
+          </ul>
+          <a class="btn" href="variant-1/index.html">Открыть вариант <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="variant-card">
+        <a class="variant-card__preview" href="variant-2/index.html" aria-label="Открыть вариант 2 — Светлый минимализм">
+          <img src="previews/variant-2.jpg" alt="Превью варианта 2 «Светлый минимализм»: белый первый экран, голубая сфера и плавающие карточки" loading="lazy">
+        </a>
+        <div class="variant-card__body">
+          <div class="variant-card__top">
+            <span class="variant-card__num">Вариант 02</span>
+            <div class="swatches" aria-label="Палитра: синий, голубой, красный, жёлтый">
+              <span style="--c:#0a4d8d"></span>
+              <span style="--c:#267ecc"></span>
+              <span style="--c:#f12e2a"></span>
+              <span style="--c:#ffba00"></span>
+            </div>
+          </div>
+          <h2>Светлый минимализм</h2>
+          <p>Воздушный современный дизайн с мягкими подложками, скруглениями и понятной иерархией.</p>
+          <ul class="features">
+            <li>Белый первый экран с цветными акцентами</li>
+            <li>Плавающие карточки направлений и крупные мягкие карточки услуг</li>
+            <li>Синий CTA-блок и аккуратная форма заявки</li>
+          </ul>
+          <a class="btn" href="variant-2/index.html">Открыть вариант <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="variant-card">
+        <a class="variant-card__preview" href="variant-3/index.html" aria-label="Открыть вариант 3 — Экспертный контраст">
+          <img src="previews/variant-3.jpg" alt="Превью варианта 3 «Экспертный контраст»: тёмный первый экран с оранжевыми акцентами и плитками фактов" loading="lazy">
+        </a>
+        <div class="variant-card__body">
+          <div class="variant-card__top">
+            <span class="variant-card__num">Вариант 03</span>
+            <div class="swatches" aria-label="Палитра: тёмный графит, оранжевый, бирюзовый, светло-серый">
+              <span style="--c:#0e1a29"></span>
+              <span style="--c:#f26a1b"></span>
+              <span style="--c:#128196"></span>
+              <span style="--c:#f3f4f6"></span>
+            </div>
+          </div>
+          <h2>Экспертный контраст</h2>
+          <p>Запоминающийся стиль с тёмным фоном, оранжевым акцентом и крупной структурной типографикой.</p>
+          <ul class="features">
+            <li>Контрастный первый экран с плитками ключевых фактов</li>
+            <li>Табличная сетка услуг с эффектом наведения</li>
+            <li>Оранжевая CTA-полоса и тёмная контактная панель</li>
+          </ul>
+          <a class="btn" href="variant-3/index.html">Открыть вариант <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="note" role="note">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <p>
+        <strong>Что дальше:</strong> после выбора варианта подключаем форму обратной связи Яндекса в iframe,
+        заменяем контакты-заглушки на реальные данные и публикуем сайт на хостинге с привязкой домена.
+      </p>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container page-footer__inner">
+      <span>© 2026 ООО «Стандарт 24». Демонстрационные материалы.</span>
+      <span>Статическая вёрстка без сборки · форма обратной связи будет подключена позднее</span>
+    </div>
+  </footer>
+</body>
 </html>
