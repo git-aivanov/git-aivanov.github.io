@@ -1,0 +1,131 @@
+/* ===== Variant 3 — Экспертный контраст ===== */
+/* Палитра: тёмный графит + оранжевый + бирюзовый */
+
+/* Header */
+.variant-3 .site-header {
+  background: #1a1a2e;
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+
+.variant-3 .site-header .logo {
+  color: #fa6900;
+}
+
+.variant-3 .nav-menu a {
+  color: rgba(255,255,255,0.85);
+}
+
+/* Hero */
+.variant-3 .hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+  padding: 100px 20px;
+}
+
+.variant-3 .hero h1 {
+  color: #fff;
+}
+
+.variant-3 .hero p {
+  color: rgba(255,255,255,0.75);
+}
+
+.variant-3 .btn {
+  background: #fa6900;
+  color: #fff;
+}
+
+/* Services */
+.variant-3 .section:nth-child(even) {
+  background: #121220;
+}
+
+.variant-3 .services-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.variant-3 .service-card {
+  background: #1e1e36;
+  border: 1px solid #2a2a4a;
+  border-radius: 10px;
+}
+
+.variant-3 .service-card h3 {
+  color: #fa6900;
+}
+
+.variant-3 .service-card p {
+  color: rgba(255,255,255,0.7);
+}
+
+.variant-3 .service-card .icon svg {
+  fill: #128196;
+}
+
+/* Advantages */
+.variant-3 .advantage-item .check {
+  background: #128196;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.variant-3 .advantage-item p {
+  color: rgba(255,255,255,0.85);
+}
+
+/* About */
+.variant-3 .about-text {
+  color: rgba(255,255,255,0.85);
+}
+
+/* Contact */
+.variant-3 .contact-section {
+  color: rgba(255,255,255,0.85);
+}
+
+.variant-3 .contact-info .label {
+  color: #128196;
+}
+
+.variant-3 .form-stub {
+  background: #1e1e36;
+  border: 1px solid #2a2a4a;
+}
+
+.variant-3 .form-stub h3 {
+  color: #fa6900;
+}
+
+.variant-3 .form-stub p {
+  color: rgba(255,255,255,0.6);
+}
+
+.variant-3 .form-stub .form-placeholder input,
+.variant-3 .form-stub .form-placeholder textarea {
+  border-color: #2a2a4a;
+  background: #16162b;
+  color: #fff;
+}
+
+.variant-3 .form-stub .form-placeholder input::placeholder,
+.variant-3 .form-stub .form-placeholder textarea::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+.variant-3 .form-stub .form-placeholder .btn {
+  background: #fa6900;
+  color: #fff;
+}
+
+/* Footer */
+.variant-3 .site-footer {
+  background: #1a1a2e;
+  color: rgba(255,255,255,0.4);
+  border-top: 1px solid #2a2a4a;
+}
+
+/* Section title */
+.variant-3 .section-title {
+  color: #fff;
+}

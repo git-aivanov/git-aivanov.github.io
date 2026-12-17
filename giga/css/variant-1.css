@@ -1,0 +1,110 @@
+/* ===== Variant 1 — Корпоративный стандарт ===== */
+/* Палитра: глубокий синий + зелёный CTA */
+
+/* Header */
+.variant-1 .site-header {
+  background: #00336a;
+  color: #fff;
+}
+
+.variant-1 .site-header .logo {
+  color: #fff;
+}
+
+.variant-1 .nav-menu a {
+  color: rgba(255,255,255,0.9);
+}
+
+/* Hero */
+.variant-1 .hero {
+  background: linear-gradient(135deg, #00336a 0%, #004a99 100%);
+  color: #fff;
+  padding: 100px 20px;
+}
+
+.variant-1 .hero h1 {
+  color: #fff;
+}
+
+.variant-1 .hero p {
+  color: rgba(255,255,255,0.85);
+}
+
+.variant-1 .btn {
+  background: #28a745;
+  color: #fff;
+}
+
+/* Services */
+.variant-1 .section:nth-child(even) {
+  background: #f4f7fa;
+}
+
+.variant-1 .services-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.variant-1 .service-card {
+  background: #fff;
+  border: 1px solid #e0e6ed;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.variant-1 .service-card h3 {
+  color: #00336a;
+}
+
+.variant-1 .service-card .icon svg {
+  fill: #00336a;
+}
+
+/* Advantages */
+.variant-1 .advantage-item .check {
+  background: #28a745;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+/* About */
+.variant-1 .about-text {
+  color: #333;
+}
+
+/* Contact */
+.variant-1 .contact-section {
+  color: #333;
+}
+
+.variant-1 .contact-info .label {
+  color: #00336a;
+}
+
+.variant-1 .form-stub {
+  background: #f4f7fa;
+  border: 1px solid #e0e6ed;
+}
+
+.variant-1 .form-stub h3 {
+  color: #00336a;
+}
+
+.variant-1 .form-stub .form-placeholder input,
+.variant-1 .form-stub .form-placeholder textarea {
+  border-color: #c8d6e5;
+}
+
+.variant-1 .form-stub .form-placeholder .btn {
+  background: #28a745;
+  color: #fff;
+}
+
+/* Footer */
+.variant-1 .site-footer {
+  background: #00336a;
+  color: rgba(255,255,255,0.6);
+}
+
+/* Section title */
+.variant-1 .section-title {
+  color: #00336a;
+}

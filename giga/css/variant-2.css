@@ -1,0 +1,115 @@
+/* ===== Variant 2 — Светлый эксперт ===== */
+/* Палитра: белый, голубые подложки, синий, красные и жёлтые акценты */
+
+/* Header */
+.variant-2 .site-header {
+  background: #fff;
+  color: #1a2940;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.variant-2 .site-header .logo {
+  color: #0a4d8d;
+}
+
+.variant-2 .nav-menu a {
+  color: #1a2940;
+}
+
+/* Hero */
+.variant-2 .hero {
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f4fd 100%);
+  color: #1a2940;
+  padding: 100px 20px;
+}
+
+.variant-2 .hero h1 {
+  color: #0a4d8d;
+}
+
+.variant-2 .hero p {
+  color: #1a2940;
+}
+
+.variant-2 .btn {
+  background: #f12e2a;
+  color: #fff;
+}
+
+/* Services */
+.variant-2 .section:nth-child(even) {
+  background: #f5f9fd;
+}
+
+.variant-2 .services-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.variant-2 .service-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(10,77,141,0.06);
+  border: 1px solid #e8f0f8;
+}
+
+.variant-2 .service-card h3 {
+  color: #0a4d8d;
+}
+
+.variant-2 .service-card .icon svg {
+  fill: #267ecc;
+}
+
+/* Advantages */
+.variant-2 .advantage-item .check {
+  background: #ffba00;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+/* About */
+.variant-2 .about-text {
+  color: #1a2940;
+}
+
+/* Contact */
+.variant-2 .contact-section {
+  color: #1a2940;
+}
+
+.variant-2 .contact-info .label {
+  color: #267ecc;
+}
+
+.variant-2 .form-stub {
+  background: #f5f9fd;
+  border: 1px solid #dce8f5;
+  border-radius: 16px;
+}
+
+.variant-2 .form-stub h3 {
+  color: #0a4d8d;
+}
+
+.variant-2 .form-stub .form-placeholder input,
+.variant-2 .form-stub .form-placeholder textarea {
+  border-color: #c8ddf0;
+  border-radius: 10px;
+}
+
+.variant-2 .form-stub .form-placeholder .btn {
+  background: #f12e2a;
+  color: #fff;
+  border-radius: 10px;
+}
+
+/* Footer */
+.variant-2 .site-footer {
+  background: #0a4d8d;
+  color: rgba(255,255,255,0.6);
+}
+
+/* Section title */
+.variant-2 .section-title {
+  color: #0a4d8d;
+}
